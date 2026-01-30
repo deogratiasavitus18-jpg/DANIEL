@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
+  <title>Zombie Assault (Prototype)</title>
+  <style>
+    html,body { width:100%; height:100%; margin:0; padding:0; background:#111; color:#ddd; font-family:Inter, Arial, sans-serif; }
+    #game { width:100%; height:100vh; display:flex; align-items:center; justify-content:center; }
+    canvas { max-width:100%; height:auto; image-rendering:pixelated; }
+    .no-js { text-align:center; padding:2rem; }
+  </style>
+</head>
+<body>
+  <div id="game">
+    <noscript class="no-js">This game requires JavaScript to run.</noscript>
+  </div>
+
+  <!-- Phaser 3 -->
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3/dist/phaser.min.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>
